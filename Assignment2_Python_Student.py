@@ -43,7 +43,7 @@ print('5. p-value:', p_value)
 
 # 문제 6. 조건문으로 결론을 작성할 것
 # TODO: 아래 조건의 None을 p_value로 수정할 것
-if p_value is not p_value:
+if p_value is not None:
     if p_value < alpha:
         print('귀무가설을 기각함')
     else:
@@ -51,7 +51,7 @@ if p_value is not p_value:
 
 # 문제 7. 표준정규분포, 왼쪽 기각역, 검정통계량을 시각화할 것
 # fill_between(구간, 곡선값)은 해당 부분의 아래쪽 면적을 채움
-if z_stat is not p_value and critical_z is not p_value:
+if z_stat is not None and critical_z is not None:
     x = np.linspace(-4, 4, 500)
     y = stats.norm.pdf(x)
     plt.plot(x, y, label='Standard normal density')
